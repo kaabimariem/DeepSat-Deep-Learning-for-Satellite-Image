@@ -1,0 +1,99 @@
+{
+ "domaine_traite": {
+  "ancien_gan": {
+   "frechet": 149.69934948141145,
+   "ecart_spectre": 0.45099908113479614,
+   "diversite": 0.2163832187652588,
+   "distance_entrainement": 0.09583719074726105,
+   "terrains": {
+    "culture annuelle": 11.8,
+    "forêt": 0.2,
+    "végétation herbacée": 12.7,
+    "autoroute": 13.9,
+    "zone industrielle": 6.2,
+    "pâturage": 2.1,
+    "culture permanente": 9.3,
+    "zone résidentielle": 5.0,
+    "rivière": 15.3,
+    "mer ou lac": 23.6
+   },
+   "frechet_classifieur_v2": 182.58224937346813
+  },
+  "nouveau_gan": {
+   "frechet": 9.432125822051148,
+   "ecart_spectre": 0.11864446103572845,
+   "diversite": 0.2347194254398346,
+   "distance_entrainement": 0.09348668158054352,
+   "terrains": {
+    "culture annuelle": 8.6,
+    "forêt": 0.2,
+    "végétation herbacée": 8.5,
+    "autoroute": 10.6,
+    "zone industrielle": 9.1,
+    "pâturage": 1.5,
+    "culture permanente": 6.5,
+    "zone résidentielle": 8.1,
+    "rivière": 23.0,
+    "mer ou lac": 23.9
+   },
+   "frechet_classifieur_v2": 6.827478692569684
+  },
+  "vraies_images": {
+   "frechet": 5.025623875133078,
+   "ecart_spectre": 0.014993659220635891,
+   "diversite": 0.26730766892433167,
+   "distance_entrainement": 0.0967332050204277,
+   "terrains": {
+    "culture annuelle": 10.2,
+    "forêt": 0.1,
+    "végétation herbacée": 8.6,
+    "autoroute": 10.2,
+    "zone industrielle": 10.0,
+    "pâturage": 2.1,
+    "culture permanente": 5.7,
+    "zone résidentielle": 6.7,
+    "rivière": 23.9,
+    "mer ou lac": 22.4
+   },
+   "frechet_classifieur_v2": 1.9074414536169115
+  }
+ },
+ "domaine_original": {
+  "ancien_gan": {
+   "frechet": 80.0542360242448,
+   "ecart_spectre": 0.5189061164855957,
+   "diversite": 0.16405057907104492,
+   "distance_entrainement": 0.05067814141511917,
+   "terrains": {
+    "culture annuelle": 10.9,
+    "forêt": 13.5,
+    "végétation herbacée": 20.9,
+    "autoroute": 3.8,
+    "zone industrielle": 1.5,
+    "pâturage": 11.7,
+    "culture permanente": 14.0,
+    "zone résidentielle": 11.8,
+    "rivière": 2.9,
+    "mer ou lac": 8.9
+   }
+  },
+  "vraies_images": {
+   "frechet": 2.5932373029024802,
+   "ecart_spectre": 0.017204156145453453,
+   "diversite": 0.2037355601787567,
+   "distance_entrainement": 0.05247991904616356,
+   "terrains": {
+    "culture annuelle": 12.0,
+    "forêt": 11.9,
+    "végétation herbacée": 12.0,
+    "autoroute": 7.3,
+    "zone industrielle": 9.4,
+    "pâturage": 6.2,
+    "culture permanente": 9.5,
+    "zone résidentielle": 10.2,
+    "rivière": 11.3,
+    "mer ou lac": 10.0
+   }
+  }
+ }
+}

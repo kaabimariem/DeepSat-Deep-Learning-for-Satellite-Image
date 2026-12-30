@@ -1,0 +1,5 @@
+{'epoch': 1, 'perte_discriminateur': 1.4652, 'perte_generateur': 0.6148, 'score_vraies': 0.4562, 'score_fausses': -0.4435, 'secondes': 1053}
+{'epoch': 2, 'perte_discriminateur': 1.7304, 'perte_generateur': 0.4203, 'score_vraies': 0.0968, 'score_fausses': -0.244, 'secondes': 990}
+{'epoch': 3, 'perte_discriminateur': 1.7883, 'perte_generateur': 0.3738, 'score_vraies': 0.0498, 'score_fausses': -0.2088, 'secondes': 461}
+{'epoch': 4, 'perte_discriminateur': 1.8154, 'perte_generateur': 0.3336, 'score_vraies': 0.0582, 'score_fausses': -0.1599, 'secondes': 491}
+{'epoch': 5, 'perte_discriminateur': 1.8028, 'perte_generateur': 0.362, 'score_vraies': 0.0377, 'score_fausses': -0.1956, 'secondes': 462}

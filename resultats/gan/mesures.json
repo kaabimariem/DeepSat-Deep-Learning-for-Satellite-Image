@@ -1,0 +1,36 @@
+{
+ "creees": {
+  "ecart_entre_images": 0.15378135442733765,
+  "nettete": 0.024592556059360504,
+  "distance_entrainement": 0.04893512278795242,
+  "terrains": {
+   "culture annuelle": 11.4,
+   "forêt": 11.7,
+   "végétation herbacée": 20.3,
+   "autoroute": 4.3,
+   "zone industrielle": 0.7,
+   "pâturage": 10.1,
+   "culture permanente": 14.9,
+   "zone résidentielle": 13.1,
+   "rivière": 3.1,
+   "mer ou lac": 10.4
+  }
+ },
+ "vraies": {
+  "ecart_entre_images": 0.18572093546390533,
+  "nettete": 0.022908750921487808,
+  "distance_entrainement": 0.0511927455663681,
+  "terrains": {
+   "culture annuelle": 10.0,
+   "forêt": 10.3,
+   "végétation herbacée": 13.3,
+   "autoroute": 7.4,
+   "zone industrielle": 9.5,
+   "pâturage": 5.7,
+   "culture permanente": 8.9,
+   "zone résidentielle": 11.3,
+   "rivière": 12.3,
+   "mer ou lac": 11.3
+  }
+ }
+}

@@ -1,0 +1,39 @@
+autoencoder g1 : 20 epochs, MSE val 0.00283, 2678 s
+autoencoder g0 : 20 epochs, MSE val 0.00299, 2683 s
+autoencoder g2 : 20 epochs, MSE val 0.00292, 1942 s
+B_001_g0 : 10 tours, accuracy val 0.412, 218 s
+A_001_g0 : 10 tours, accuracy val 0.463, 222 s
+C_001_g0 : 19 tours, accuracy val 0.437, 20 s
+A_005_g0 : 10 tours, accuracy val 0.606, 212 s
+C_005_g0 : 25 tours, accuracy val 0.497, 36 s
+B_005_g0 : 11 tours, accuracy val 0.590, 236 s
+A_010_g0 : 11 tours, accuracy val 0.678, 235 s
+C_010_g0 : 31 tours, accuracy val 0.496, 39 s
+B_010_g0 : 17 tours, accuracy val 0.668, 364 s
+A_100_g0 : 18 tours, accuracy val 0.800, 377 s
+C_100_g0 : 35 tours, accuracy val 0.528, 57 s
+A_001_g1 : 10 tours, accuracy val 0.423, 200 s
+B_100_g0 : 30 tours, accuracy val 0.819, 629 s
+C_001_g1 : 17 tours, accuracy val 0.427, 21 s
+B_001_g1 : 10 tours, accuracy val 0.382, 215 s
+A_005_g1 : 11 tours, accuracy val 0.594, 226 s
+C_005_g1 : 29 tours, accuracy val 0.487, 36 s
+B_005_g1 : 11 tours, accuracy val 0.570, 221 s
+A_010_g1 : 12 tours, accuracy val 0.656, 227 s
+C_010_g1 : 30 tours, accuracy val 0.489, 30 s
+B_010_g1 : 21 tours, accuracy val 0.681, 414 s
+A_100_g1 : 38 tours, accuracy val 0.831, 677 s
+C_100_g1 : 40 tours, accuracy val 0.516, 55 s
+B_100_g1 : 34 tours, accuracy val 0.842, 569 s
+A_001_g2 : 10 tours, accuracy val 0.413, 193 s
+C_001_g2 : 27 tours, accuracy val 0.383, 28 s
+B_001_g2 : 11 tours, accuracy val 0.400, 208 s
+A_005_g2 : 11 tours, accuracy val 0.656, 202 s
+C_005_g2 : 36 tours, accuracy val 0.438, 35 s
+B_005_g2 : 14 tours, accuracy val 0.635, 246 s
+A_010_g2 : 14 tours, accuracy val 0.718, 259 s
+C_010_g2 : 32 tours, accuracy val 0.449, 36 s
+B_010_g2 : 18 tours, accuracy val 0.709, 347 s
+A_100_g2 : 26 tours, accuracy val 0.832, 4369 s
+C_100_g2 : 40 tours, accuracy val 0.470, 97 s
+B_100_g2 : 40 tours, accuracy val 0.843, 4762 s

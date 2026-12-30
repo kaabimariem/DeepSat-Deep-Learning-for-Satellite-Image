@@ -1,0 +1,12 @@
+# Résultats et référence V1 : Git garde chaque octet tel quel.
+# Sinon, un changement de fins de ligne fausserait les empreintes SHA-256.
+/resultats/** -text
+/sauvegarde_v1/** -text
+
+# Fichiers binaires : jamais de conversion ni de comparaison ligne par ligne
+*.png binary
+*.jpg binary
+*.npy binary
+*.h5  binary
+*.pt  binary
+*.zip binary

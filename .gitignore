@@ -1,0 +1,74 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Environnements virtuels ---
+venv/
+.venv/
+env/
+
+# --- Secrets et réglages personnels ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+.claude/
+
+# --- Système et fichiers temporaires ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.tmp.npy
+
+# --- Graphe graphify (outil local, contient des chemins personnels) ---
+graphify-out/
+
+# --- Données : à télécharger (voir README) ou recréées par les scripts, > 100 Mo ---
+/data/
+/EuroSAT_RGB/
+/EuroSAT_RGB.zip
+
+# --- Essais rapides (option --essai) ---
+/resultats/essai_rapide*/
+/resultats/gan_essai/
+/resultats/gan_v2_essai/
+
+# --- Journaux qui contiennent un chemin personnel (mêmes pertes dans pertes.csv) ---
+/resultats/journal_gan.txt
+/resultats/journal_gan_v2.txt
+
+# --- Premier essai du GAN V2, abandonné : seul son journal est publié ---
+/resultats/gan_v2_abandonne/*
+!/resultats/gan_v2_abandonne/journal.txt
+
+# --- Poids des autoencoders et classifieurs : environ 940 Mo au total ---
+# Publiés : ceux qu'utilisent predire.py, tests_v2.py, evaluer_gan.py et comparer_gan.py
+/resultats/modeles/*.weights.h5
+/resultats/modeles_v2/*.weights.h5
+!/resultats/modeles/B_100_g2.weights.h5
+!/resultats/modeles/A_001_g0.weights.h5
+!/resultats/modeles/autoencoder_g0.weights.h5
+!/resultats/modeles_v2/A_100_g2.weights.h5
+!/resultats/modeles_v2/autoencoder_g0.weights.h5
+
+# --- GAN : gan.pt est publié, ainsi que les images d'epochs lues par les figures ---
+/resultats/gan_v2/generateur_*.pt
+/resultats/gan/images_*.npy
+/resultats/gan_v2/images_*.npy
+!/resultats/gan/images_001.npy
+!/resultats/gan/images_002.npy
+!/resultats/gan/images_005.npy
+!/resultats/gan/images_010.npy
+!/resultats/gan/images_020.npy
+!/resultats/gan/images_030.npy
+!/resultats/gan_v2/images_005.npy
+!/resultats/gan_v2/images_010.npy
+!/resultats/gan_v2/images_020.npy
+!/resultats/gan_v2/images_030.npy
